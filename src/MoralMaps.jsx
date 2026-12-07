@@ -26,6 +26,7 @@ import {
   REISMODUS,
   REISGENOTEN,
   OVERSLAAN,
+  STEUNTJE,
 } from "./zuidroute-teksten.js";
 import { STEUNTJE_CONFIG } from "./steuntje-config.js";
 import Tegenwind, { TegenwindTerugblik3m } from "./Tegenwind.jsx";

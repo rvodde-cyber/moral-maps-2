@@ -25,8 +25,11 @@ export default function PrintOverlay({ open, html, title, onClose }) {
 
   useEffect(() => {
     if (!open) return undefined;
+    // Reset UI-hints bij elke open (zelfde gedrag als voorheen); geen veilig alternatief zonder remount-key van parent.
+    /* eslint-disable react-hooks/set-state-in-effect -- overlay opent opnieuw schoon, PDF-flow ongewijzigd */
     setPrintHint(false);
     setShowHtmlDownload(false);
+    /* eslint-enable react-hooks/set-state-in-effect */
     prevBodyOverflow.current = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     window.scrollTo({ top: 0, left: 0, behavior: "instant" });
