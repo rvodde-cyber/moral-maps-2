@@ -1,5 +1,13 @@
 # Logboek Moral APS
 
+## 2026-12-07 — Bevriezing Roadtrip voor klasgebruik
+- Productie (`main`) is bevroren voor klasgebruik; tag `klasgebruik-2026-12`; cacheversie `moral-maps-2-static-v11`.
+- Alleen bugfixes en tekstcorrecties gaan in `main`, altijd via een pull request met Vercel-preview; Richard merget zelf.
+- Bij elke wijziging in `main` gaat de versie in `public/sw.js` één omhoog.
+- Elk pull request slaagt eerst op `npm run lint` en `npm run build`.
+- De opslagsleutel `moralmaps_journey`, het adres en de structuur van de reis (deel1 t/m deel4) worden niet gewijzigd.
+- Nieuwe ideeën en grotere wijzigingen gaan op de branch `ontwikkeling` en pas na de lesperiode naar `main`.
+
 ## 2026-04-20
 - Nieuw project aangemaakt: `C:\Users\876409\moral aps` (kopie van `moral-maps`).
 - Terminologie in de actieve flow geneutraliseerd naar `collega`, `medewerker` en `leidinggevende`.
