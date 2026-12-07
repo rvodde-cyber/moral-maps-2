@@ -15,5 +15,7 @@ function scrollNaarBoven() {
 export function useScrollNaarBoven(deps) {
   useLayoutEffect(() => {
     scrollNaarBoven();
+    // Callers geven bewust een deps-array mee; hook-API blijft zo gelijk aan bestaand gedrag.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, deps);
 }
